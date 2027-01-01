@@ -4,7 +4,7 @@ Updates für die Wohnzimmer-App auf Android TV.
 
 Hier liegt immer nur die aktuelle `Wohnzimmer.apk`. Die Fernseher prüfen etwa alle sechs Stunden, ob es eine neue Fassung gibt. Installiert wird erst nach Bestätigung am Fernseher.
 
-**Aktuell:** Version 8.7
+**Aktuell:** Version 8.8
 
 In dieses Repository gehört **nicht** die `Wohnzimmer-Projekt.zip`, weil sie den privaten Schlüssel enthält.
 
