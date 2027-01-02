@@ -6,6 +6,8 @@ Hier liegt immer nur die aktuelle `Wohnzimmer.apk`. Die Fernseher prüfen etwa a
 
 **Aktuell:** Version 9.8
 
+Im Ordner `docs` liegt eine Wetter- und Solarseite fürs Handy. Ort und Anlage stehen nicht darin, sondern nur im persönlichen Link.
+
 In dieses Repository gehört **nicht** die `Wohnzimmer-Projekt.zip`, weil sie den privaten Schlüssel enthält.
 
 Basis: [APL Launcher](https://github.com/Knikt/APL-Launcher) (MIT-Lizenz).
