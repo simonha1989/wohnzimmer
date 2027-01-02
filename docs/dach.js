@@ -75,5 +75,5 @@ function roofPower(om, more, geo, air, sat, now) {
   });
   return out;
 }
-global.Dach = { rechne: roofPower, sonne: sunAt, frei: overRidge, lage(k) { ROOF = { ...ROOF, latitude: k.lat, longitude: k.lon, ...k.pv }; RIDGE = Array.isArray(k.berg) && k.berg.length === 72 ? k.berg : Array(72).fill(0); } };
+global.Dach = { teile: split, rechne: roofPower, sonne: sunAt, frei: overRidge, lage(k) { ROOF = { ...ROOF, latitude: k.lat, longitude: k.lon, ...k.pv }; RIDGE = Array.isArray(k.berg) && k.berg.length === 72 ? k.berg : Array(72).fill(0); } };
 })(window);
